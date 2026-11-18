@@ -76,3 +76,17 @@ This evaluation saves the generations. Second, replace the generation directory 
 cd d-opsd-code/eval
 python parse_and_get_acc.py
 ```
+
+## Citation
+
+If you use FlashLoop in research, please cite it:
+
+```bibtex
+@article{luo2026learning,
+  title={Learning from the Self-future: On-policy Self-distillation for dLLMs},
+  author={Luo, Yifu and Chen, Zeyu and Wang, Haoyu and Hu, Xinhao and Zhang, Yuxuan and Sha, Zhizhou and Liu, Shiwei},
+  journal={arXiv preprint arXiv:2606.18195},
+  year={2026}
+}
+```
+
